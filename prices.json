@@ -1,146 +1,146 @@
 {
-  "updated": "2026-12-21T19:23:33+09:00",
+  "updated": "2026-12-22T13:51:18+09:00",
   "source": "naver-finance (unofficial, delayed)",
   "stocks": [
     {
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 186300,
-      "changeRate": 4.6
+      "price": 179300,
+      "changeRate": -3.39
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1249000,
-      "changeRate": 1.96
+      "price": 1184000,
+      "changeRate": -5.05
     },
     {
       "code": "373220",
       "name": "LG에너지솔루션",
       "market": "KOSPI",
-      "price": 353000,
-      "changeRate": 0.14
+      "price": 351500,
+      "changeRate": -0.14
     },
     {
       "code": "006400",
       "name": "삼성SDI",
       "market": "KOSPI",
-      "price": 471000,
-      "changeRate": 0.21
+      "price": 441000,
+      "changeRate": -6.17
     },
     {
       "code": "207940",
       "name": "삼성바이오로직스",
       "market": "KOSPI",
-      "price": 1369000,
-      "changeRate": -0.58
+      "price": 1397000,
+      "changeRate": 2.34
     },
     {
       "code": "068270",
       "name": "셀트리온",
       "market": "KOSPI",
-      "price": 207500,
-      "changeRate": -1.89
+      "price": 212000,
+      "changeRate": 2.17
     },
     {
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 319500,
-      "changeRate": 17.25
+      "price": 313500,
+      "changeRate": -0.16
     },
     {
       "code": "000270",
       "name": "기아",
       "market": "KOSPI",
-      "price": 104200,
-      "changeRate": 8.2
+      "price": 106700,
+      "changeRate": 3.39
     },
     {
       "code": "035420",
       "name": "NAVER",
       "market": "KOSPI",
-      "price": 157400,
-      "changeRate": 4.31
+      "price": 155800,
+      "changeRate": -0.51
     },
     {
       "code": "035720",
       "name": "카카오",
       "market": "KOSPI",
-      "price": 30450,
-      "changeRate": 4.1
+      "price": 30650,
+      "changeRate": 0.99
     },
     {
       "code": "005490",
       "name": "POSCO홀딩스",
       "market": "KOSPI",
       "price": 275000,
-      "changeRate": 0.36
+      "changeRate": 0.55
     },
     {
       "code": "004020",
       "name": "현대제철",
       "market": "KOSPI",
-      "price": 30200,
-      "changeRate": 1.68
+      "price": 31250,
+      "changeRate": 3.82
     },
     {
       "code": "105560",
       "name": "KB금융",
       "market": "KOSPI",
-      "price": 139900,
-      "changeRate": 1.75
+      "price": 140800,
+      "changeRate": 0.43
     },
     {
       "code": "055550",
       "name": "신한지주",
       "market": "KOSPI",
-      "price": 83600,
-      "changeRate": 1.21
+      "price": 83900,
+      "changeRate": 0.36
     },
     {
       "code": "352820",
       "name": "하이브",
       "market": "KOSPI",
-      "price": 170400,
-      "changeRate": 0.35
+      "price": 176600,
+      "changeRate": 3.82
     },
     {
       "code": "329180",
       "name": "HD현대중공업",
       "market": "KOSPI",
-      "price": 277000,
-      "changeRate": 0.73
+      "price": 281000,
+      "changeRate": 1.81
     },
     {
       "code": "042660",
       "name": "한화오션",
       "market": "KOSPI",
-      "price": 52000,
-      "changeRate": -1.89
+      "price": 52100,
+      "changeRate": 0.19
     },
     {
       "code": "017670",
       "name": "SK텔레콤",
       "market": "KOSPI",
-      "price": 73800,
-      "changeRate": 1.79
+      "price": 72600,
+      "changeRate": -1.36
     },
     {
       "code": "030200",
       "name": "KT",
       "market": "KOSPI",
-      "price": 46550,
-      "changeRate": 1.53
+      "price": 46950,
+      "changeRate": 1.4
     },
     {
       "code": "035900",
       "name": "JYP Ent.",
       "market": "KOSDAQ",
-      "price": 46300,
-      "changeRate": 1.2
+      "price": 47250,
+      "changeRate": 2.38
     }
   ]
 }
